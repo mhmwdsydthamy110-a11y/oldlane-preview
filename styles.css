@@ -295,6 +295,7 @@ html.static .hero-media{height:var(--vhpx,62vh)}
 
 
 /* ---------- cart ---------- */
+.cartpanel[hidden],.cartbar[hidden],.cart-copied[hidden],.cart-empty[hidden]{display:none}
 .item{flex-direction:row;align-items:center;justify-content:space-between;gap:14px}
 .item-t{display:flex;flex-direction:column;gap:3px;min-width:0}
 .item-side{display:flex;align-items:center;gap:10px;flex:0 0 auto}
