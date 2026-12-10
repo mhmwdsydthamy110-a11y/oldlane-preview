@@ -222,6 +222,7 @@ section[id]{scroll-margin-top:84px}
 .card .c-d{font-size:13px;color:var(--ink-2);line-height:1.55}
 
 /* ---------- book ---------- */
+.handle{unicode-bidi:isolate;letter-spacing:.02em;font-weight:600}
 .book{padding-block:clamp(56px,8vw,96px);background:var(--olive);color:#f3efe6}
 .book-in{display:grid;gap:clamp(24px,4vw,48px);align-items:center}
 .book h2{color:#f7f3ec}
