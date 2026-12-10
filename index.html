@@ -106,20 +106,38 @@
 
         <div class="menu-group reveal">
           <h3>قهوة ساخنة</h3>
-          <div class="item"><span class="n">إسبريسو</span><span class="d">شوت قصير ومركّز</span></div>
+          <div class="item" data-id="espresso">
+            <div class="item-t"><span class="n">إسبريسو</span><span class="d">شوت قصير ومركّز</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="espresso" aria-label="أضف إسبريسو إلى السلة">+</button></div>
+          </div>
         </div>
 
         <div class="menu-group reveal">
           <h3>قهوة باردة</h3>
-          <div class="item"><span class="n">إسبريسو فريدو</span><span class="d">إسبريسو مخفوق مع الثلج</span></div>
-          <div class="item"><span class="n">قهوة مثلجة</span><span class="d">تُقدَّم في كوب بارد مع الثلج</span></div>
+          <div class="item" data-id="freddo">
+            <div class="item-t"><span class="n">إسبريسو فريدو</span><span class="d">إسبريسو مخفوق مع الثلج</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="freddo" aria-label="أضف إسبريسو فريدو إلى السلة">+</button></div>
+          </div>
+          <div class="item" data-id="iced">
+            <div class="item-t"><span class="n">قهوة مثلجة</span><span class="d">تُقدَّم في كوب بارد مع الثلج</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="iced" aria-label="أضف قهوة مثلجة إلى السلة">+</button></div>
+          </div>
         </div>
 
         <div class="menu-group reveal">
           <h3>مخبوزات وحلويات</h3>
-          <div class="item"><span class="n">كيك بالكريمة</span><span class="d">قطعة كيك تُقدَّم مع الكريمة</span></div>
-          <div class="item"><span class="n">حلا بالكريمة</span><span class="d">قطعة محشوّة بالكريمة</span></div>
-          <div class="item"><span class="n">مخبوزات</span><span class="d">من المخبز</span></div>
+          <div class="item" data-id="cake">
+            <div class="item-t"><span class="n">كيك بالكريمة</span><span class="d">قطعة كيك تُقدَّم مع الكريمة</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="cake" aria-label="أضف كيك بالكريمة إلى السلة">+</button></div>
+          </div>
+          <div class="item" data-id="hala">
+            <div class="item-t"><span class="n">حلا بالكريمة</span><span class="d">قطعة محشوّة بالكريمة</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="hala" aria-label="أضف حلا بالكريمة إلى السلة">+</button></div>
+          </div>
+          <div class="item" data-id="bakery">
+            <div class="item-t"><span class="n">مخبوزات</span><span class="d">من المخبز</span></div>
+            <div class="item-side"><span class="price">السعر من الفرع</span><button class="add" type="button" data-add="bakery" aria-label="أضف مخبوزات إلى السلة">+</button></div>
+          </div>
         </div>
 
       </div>
@@ -221,6 +239,40 @@
   </section>
 
 </main>
+
+
+  <!-- CART BAR -->
+  <div class="cartbar" id="cartbar" hidden>
+    <div class="wrap">
+      <button class="cartbar-btn" id="cartOpen" type="button">
+        <span class="cb-count" id="cbCount" aria-live="polite">٠</span>
+        <span class="cb-label">سلة الطلب</span>
+        <span class="cb-note">الإجمالي يُأكَّد في الفرع</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CART PANEL -->
+  <div class="cartpanel" id="cartPanel" hidden>
+    <div class="cart-scrim" data-close></div>
+    <div class="cart-sheet" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-top">
+        <h3 id="cartTitle">سلة الطلب</h3>
+        <button class="cart-x" type="button" data-close aria-label="إغلاق السلة">×</button>
+      </div>
+      <div class="cart-lines" id="cartLines"></div>
+      <p class="cart-empty" id="cartEmpty">السلة فاضية. أضف صنفًا من المنيو.</p>
+      <div class="cart-sum">
+        <div><span>الإجمالي</span><b>يُأكَّد في الفرع</b></div>
+        <p>الأسعار غير منشورة، فالفرع يؤكد الإجمالي عند الطلب.</p>
+      </div>
+      <div class="cart-actions">
+        <a class="btn" id="cartDm" href="https://ig.me/m/oldlane.sa" target="_blank" rel="noopener">أرسل الطلب على إنستقرام</a>
+        <button class="btn btn-line" id="cartCopy" type="button">انسخ الطلب</button>
+      </div>
+      <p class="cart-copied" id="cartCopied" hidden>تم نسخ الطلب. الصقه في رسالة إنستقرام.</p>
+    </div>
+  </div>
 
 <footer class="foot">
   <div class="wrap foot-in">
